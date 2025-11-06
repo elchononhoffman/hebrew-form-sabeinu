@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>טופס רישום</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Noto Sans Hebrew", sans-serif;
+      background: #fafafa;
+      color: #111;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px;
+      text-align: right;         /* keep hebrew alignment */
+      direction: rtl;            /* force RTL */
+    }
+    h1 { margin: 0 0 16px; font-size: 1.6rem; }
+    p  { margin: 0 0 16px; line-height: 1.6; }
+
+    /* Responsive iframe container (keeps aspect while allowing tall content) */
+    .iframe-box {
+      position: relative;
+      width: 100%;
+      min-height: 1200px;        /* adjust if your form is longer */
+      border: 1px solid #e6e6e6;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 1px 6px rgba(0,0,0,.06);
+    }
+    .iframe-box iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Small screens: allow extra height */
+    @media (max-width: 480px) {
+      .iframe-box { min-height: 1600px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>טופס רישום</h1>
+    <p>אנא מלאו את הפרטים בטופס למטה. הדף מכוון לימין ומותאם לעברית.</p>
+
+    <div class="iframe-box">
+      <!-- Replace YOUR_FORM_ID below -->
+      <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLSejcMfThXmTFcPDL87o5FrNuGTeS2KOhjvqxyjKODlbo3DiXw/viewform?embedded=true&hl=iw"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <p>אם יש בעיה בתצוגה, רעננו את הדף או נסו דפדפן אחר.</p>
+  </div>
+</body>
+</html>
